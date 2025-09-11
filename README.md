@@ -23,3 +23,5 @@ This project replicates a full-scale real-time data pipeline using **Azure Datab
 
 ## 📂 Project Structure
 
+<img width="940" height="429" alt="image" src="https://github.com/user-attachments/assets/22537f92-3e1f-45a2-b908-2b965ece8fea" />
+
